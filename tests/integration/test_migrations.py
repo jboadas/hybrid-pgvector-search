@@ -39,7 +39,8 @@ async def test_migration_upgrade_and_downgrade(database_url: str) -> None:
     await admin.execute(f'CREATE DATABASE "{database_name}"')
     await admin.close()
 
-    test_url = str(parsed.set(database=database_name))
+    # str(URL) masks the password as "***"; render it explicitly for the subprocess.
+    test_url = parsed.set(database=database_name).render_as_string(hide_password=False)
     try:
         upgrade = _run_alembic(["upgrade", "head"], test_url)
         assert upgrade.returncode == 0, upgrade.stderr
