@@ -1,0 +1,24 @@
+{"query": "asyncio event loop cancellation timeout kubernetes", "relevant": ["python-async-01", "python-async-02", "python-async-03"]}
+{"query": "TaskGroup coroutine cancellation", "relevant": ["python-async-01", "python-async-02", "python-async-03"]}
+{"query": "FastAPI dependency injection Pydantic validation terraform", "relevant": ["fastapi-01", "fastapi-02", "fastapi-03"]}
+{"query": "FastAPI response model OpenAPI", "relevant": ["fastapi-01", "fastapi-02", "fastapi-03"]}
+{"query": "SQLAlchemy async session transaction rollback graphql", "relevant": ["sqlalchemy-01", "sqlalchemy-02", "sqlalchemy-03"]}
+{"query": "SQLAlchemy connection pool Alembic migration", "relevant": ["sqlalchemy-01", "sqlalchemy-02", "sqlalchemy-03"]}
+{"query": "PostgreSQL full text search GIN index kafka", "relevant": ["postgres-01", "postgres-02", "postgres-03"]}
+{"query": "PostgreSQL EXPLAIN MVCC transaction", "relevant": ["postgres-01", "postgres-02", "postgres-03"]}
+{"query": "pgvector HNSW cosine distance embeddings react", "relevant": ["pgvector-01", "pgvector-02", "pgvector-03"]}
+{"query": "pgvector IVFFlat vector column index", "relevant": ["pgvector-01", "pgvector-02", "pgvector-03"]}
+{"query": "hybrid retrieval reciprocal rank fusion BM25 typescript", "relevant": ["retrieval-01", "retrieval-02", "retrieval-03"]}
+{"query": "BM25 lexical vector search recall", "relevant": ["retrieval-01", "retrieval-02", "retrieval-03"]}
+{"query": "pytest fixtures integration tests Testcontainers elixir", "relevant": ["testing-01", "testing-02", "testing-03"]}
+{"query": "pytest parametrization assertions coverage", "relevant": ["testing-01", "testing-02", "testing-03"]}
+{"query": "Docker compose healthcheck multi-stage build rust", "relevant": ["docker-01", "docker-02", "docker-03"]}
+{"query": "Docker image layers volumes networks", "relevant": ["docker-01", "docker-02", "docker-03"]}
+{"query": "Linux systemd logs permissions salesforce", "relevant": ["linux-01", "linux-02", "linux-03"]}
+{"query": "Linux networking processes disk troubleshooting", "relevant": ["linux-01", "linux-02", "linux-03"]}
+{"query": "Prometheus Grafana metrics OpenTelemetry traces sap", "relevant": ["observability-01", "observability-02", "observability-03"]}
+{"query": "observability alerts dashboards SLO cardinality", "relevant": ["observability-01", "observability-02", "observability-03"]}
+{"query": "RabbitMQ retries dead letter queue idempotency mainframe", "relevant": ["queues-01", "queues-02", "queues-03"]}
+{"query": "RabbitMQ exchanges prefetch acknowledgement backoff", "relevant": ["queues-01", "queues-02", "queues-03"]}
+{"query": "record linkage fuzzy matching precision recall cobol", "relevant": ["data-quality-01", "data-quality-02", "data-quality-03"]}
+{"query": "data normalization deduplication blocking", "relevant": ["data-quality-01", "data-quality-02", "data-quality-03"]}
