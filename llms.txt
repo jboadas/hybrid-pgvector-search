@@ -1,0 +1,36 @@
+# hybrid-pgvector-search
+
+> Hybrid lexical + pgvector cosine retrieval on PostgreSQL 16 with SQLAlchemy 2.0 async, Alembic, RRF and a Recall/MRR/nDCG CI gate. Reference implementation, not production.
+
+## Canonical docs
+
+- [README](https://github.com/jboadas/hybrid-pgvector-search/blob/main/README.md)
+- [AGENTS.md](https://github.com/jboadas/hybrid-pgvector-search/blob/main/AGENTS.md)
+- [API contract](https://github.com/jboadas/hybrid-pgvector-search/blob/main/docs/api.md)
+- [Architecture](https://github.com/jboadas/hybrid-pgvector-search/blob/main/docs/architecture.md)
+- [Evaluation](https://github.com/jboadas/hybrid-pgvector-search/blob/main/reports/eval.md)
+
+## Stack
+
+Python 3.11+, FastAPI, SQLAlchemy 2.0 async, Alembic, PostgreSQL 16 + pgvector,
+asyncpg, Docker Compose, pytest, GitHub Actions.
+
+## Contract
+
+- `GET /search?q=&mode=lexical|vector|hybrid&k=1..50`
+- `GET /stats`, `GET /health`
+- `score_kind`: `ts_rank_cd`, `cosine_similarity` or `rrf`.
+
+## Invariants
+
+- `vector(384)` column; `hashing` embedder is deterministic and default.
+- GIN index for `search_vector`; HNSW index with `vector_cosine_ops`.
+- RRF fusion; scores are not comparable across modes.
+- CI evaluation gate: hybrid recall@10 >= 0.90, MRR >= 0.60.
+
+## Non-goals
+
+- No production search infrastructure, ANN tuning at scale or semantic-model
+  benchmark claims.
+- No authentication, pagination, metadata filters or multi-tenancy.
+- No real embedding model required for CI.

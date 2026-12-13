@@ -171,3 +171,10 @@ Integration tests skip unless a database is reachable, and fail when
 ## License
 
 MIT
+
+## Agent-readable layer
+
+- [AGENTS.md](AGENTS.md) — commands, env vars, invariants.
+- [llms.txt](llms.txt) — compact index for agents.
+- [docs/api.md](docs/api.md) — exact request/response contract.
+- [docs/architecture.md](docs/architecture.md) — schema, retrieval and evaluation.
